@@ -1,5 +1,5 @@
 import { Student } from './student';
-import {addStudent, viewStudent, updateStudent} from './operations';
+import {addStudent, viewStudent, updateStudent, deleteStudent} from './operations';
 
 //student array
 const students: Student[] = [];
@@ -28,6 +28,8 @@ console.log("\n===== STUDENT LIST =====");
 updateStudent(students,
     2, 'David', 24, 'david@gmail.com', 'civil', 3.5
 )
+
+deleteStudent(students, 1);
 
 
 viewStudent(students);

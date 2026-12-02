@@ -61,3 +61,57 @@ export function updateStudent(
         console.log(`Student Details updated successfully.`);
     }
 }
+
+export function deleteStudent(
+    students:Student[],
+    id:number
+):void{
+    const studentIndex = students.findIndex(
+        student => student.id === id
+    )
+    if(studentIndex !== -1){
+        students.splice(studentIndex, 1);
+        console.log(`Student deleted successfully.`);
+    } else{
+        console.log(`Student not found with the id ${id}.`);
+    }
+}
+
+
+// search student by name or id
+/* 
+export function searchStudent(
+    students: Student[],
+    searchTerm: string
+): void {
+
+    const keyword = searchTerm.trim().toLowerCase();
+
+    if (keyword === "") {
+        console.log("Please enter a name or id number.");
+        return;
+    }
+
+    const results = students.filter(student =>
+        student.name.toLowerCase().includes(keyword) ||
+        String(student.id).includes(keyword)
+    );
+
+    if (results.length === 0) {
+        console.log("Student not found!");
+        return;
+    }
+
+    console.log("\n===== SEARCH RESULTS =====");
+
+    results.forEach(student => {
+        console.log(`ID: ${student.id}`);
+        console.log(`Name: ${student.name}`);
+        console.log(`Age: ${student.age}`);
+        console.log(`Email: ${student.email}`);
+        console.log(`Department: ${student.department}`);
+        console.log(`Marks: ${student.result}`);
+        console.log("-------------------------");
+    });
+}   
+    */
