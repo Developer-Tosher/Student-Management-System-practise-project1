@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build TypeScript",
+      "type": "process",
+      "command": "tsc.cmd",
+      "args": ["-p", "${workspaceFolder}/tsconfig.json"],
+      "problemMatcher": "$tsc",
+      "group": "build"
+    }
+  ]
+}

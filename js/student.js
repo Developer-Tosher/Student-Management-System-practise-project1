@@ -12,3 +12,4 @@ class Student {
     }
 }
 exports.Student = Student;
+//# sourceMappingURL=student.js.map

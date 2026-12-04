@@ -29,7 +29,7 @@ export function viewStudent(students:Student[]):void{
             console.log(`Department: ${student.department}`);
             console.log(`Result: ${student.result}`);
         })
-        console.log("\n==================================");
+        console.log("\n ==================================");
     }
 }
 
@@ -77,8 +77,31 @@ export function deleteStudent(
     }
 }
 
-
 // search student by name or id
+export function searchStudent(
+    students: Student[], 
+    id: number,
+    keyword: string
+): void{
+     const results = students.filter(student =>
+        student.id === id ||
+        student.name.toLowerCase().includes(keyword.toLowerCase())
+    );
+
+    if (results.length === 0) {
+        console.log(`Student not found with the name or id ${keyword}`);
+        return;
+    }
+
+    console.log(`Students found with the name or id ${keyword}:`);
+
+    results.forEach(student => {
+        console.log(`ID: ${student.id}, Name: ${student.name}, Department: ${student.department}, 
+            Result: ${student.result}, Email: ${student.email}, Age: ${student.age}`);
+    });
+    
+}
+
 /* 
 export function searchStudent(
     students: Student[],

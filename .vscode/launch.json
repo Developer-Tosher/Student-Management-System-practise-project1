@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug TypeScript (build first)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/js/main.js",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build TypeScript",
+      "outFiles": ["${workspaceFolder}/js/**/*.js"]
+    }
+  ]
+}

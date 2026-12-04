@@ -1,5 +1,5 @@
 import { Student } from './student';
-import {addStudent, viewStudent, updateStudent, deleteStudent} from './operations';
+import {addStudent, viewStudent, updateStudent, deleteStudent, searchStudent} from './operations';
 
 //student array
 const students: Student[] = [];
@@ -13,7 +13,7 @@ const student2 = new Student(
     2, 'Alex', 30, 'alex@gmail.com', 'civil', 3.75
 )
 const student3 = new Student(
-    1, 'Alex', 30, 'alex@gmail.com', 'civil', 3.75
+    3, 'Alex', 30, 'alex@gmail.com', 'civil', 3.75
 )
 
 
@@ -25,14 +25,17 @@ addStudent(students, student3);
 
 console.log("\n===== STUDENT LIST =====");
 
+viewStudent(students);
+
 updateStudent(students,
     2, 'David', 24, 'david@gmail.com', 'civil', 3.5
 )
+viewStudent(students);
 
-deleteStudent(students, 1);
-
+// deleteStudent(students, 1);
 
 viewStudent(students);
 
+searchStudent(students, 1, 'John Doe');
 // Display Array
 // console.log(students);
