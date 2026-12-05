@@ -1,5 +1,6 @@
 import { Student } from './student';
 import {addStudent, viewStudent, updateStudent, deleteStudent, searchStudent} from './operations';
+import {calculateAverageResult, countStudentDepartment} from './statistics';
 
 //student array
 const students: Student[] = [];
@@ -10,7 +11,7 @@ const student1 = new Student(
 );
 
 const student2 = new Student(
-    2, 'Alex', 30, 'alex@gmail.com', 'civil', 3.75
+    2, 'Alex', 30, 'alex@gmail.com', 'civil', 3.25
 )
 const student3 = new Student(
     3, 'Alex', 30, 'alex@gmail.com', 'civil', 3.75
@@ -39,3 +40,7 @@ viewStudent(students);
 searchStudent(students, 1, 'John Doe');
 // Display Array
 // console.log(students);
+
+calculateAverageResult(students);
+
+countStudentDepartment(students);
