@@ -6,7 +6,6 @@ export function calculateAverageResult (students:Student[]):void {
         console.log("No Student available to calculate average reult"); 
         return;
     } 
-    
     else {
         const totalResult = students.reduce((sum, student) =>
         sum + student.result, 0);

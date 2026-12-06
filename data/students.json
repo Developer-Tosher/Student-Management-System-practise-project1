@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 27,
+    "email": "john@gmail.com",
+    "department": "computer",
+    "result": 3.5
+  },
+  {
+    "id": 2,
+    "name": "David",
+    "age": 24,
+    "email": "david@gmail.com",
+    "department": "civil",
+    "result": 3.5
+  },
+  {
+    "id": 3,
+    "name": "Alex",
+    "age": 30,
+    "email": "alex@gmail.com",
+    "department": "civil",
+    "result": 3.75
+  }
+]

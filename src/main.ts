@@ -1,6 +1,7 @@
 import { Student } from './student';
 import {addStudent, viewStudent, updateStudent, deleteStudent, searchStudent} from './operations';
 import {calculateAverageResult, countStudentDepartment} from './statistics';
+import {saveStudentsToFile} from './storage';
 
 //student array
 const students: Student[] = [];
@@ -44,3 +45,5 @@ searchStudent(students, 1, 'John Doe');
 calculateAverageResult(students);
 
 countStudentDepartment(students);
+
+saveStudentsToFile(students);
